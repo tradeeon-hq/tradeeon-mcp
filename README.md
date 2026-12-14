@@ -2,6 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/tradeeon-mcp)](https://www.npmjs.com/package/tradeeon-mcp)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Tradeeon MCP server on Glama](https://glama.ai/mcp/servers/tradeeon-hq/tradeeon-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tradeeon-hq/tradeeon-mcp)
 
 An [MCP](https://modelcontextprotocol.io) server that gives Claude, ChatGPT, Cursor and other AI assistants live crypto market data from [Tradeeon](https://www.tradeeon.com):
 
@@ -76,6 +77,10 @@ Add to `.vscode/mcp.json`:
 ```
 
 Any other MCP client works the same way: run `npx -y tradeeon-mcp` over stdio.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/tradeeon-hq/tradeeon-mcp). There you can browse its tools, check its quality score, and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
 
 ## Tools
 
